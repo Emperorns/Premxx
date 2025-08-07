@@ -1,0 +1,4 @@
+name = "your-worker-name"
+main = "index.js"
+type = "javascript"
+compatibility_date = "2025-01-01"
