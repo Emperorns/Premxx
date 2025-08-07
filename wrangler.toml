@@ -1,4 +1,4 @@
-name = "your-worker-name"
+name = "premxx"
 main = "index.js"
 type = "javascript"
 compatibility_date = "2025-01-01"
